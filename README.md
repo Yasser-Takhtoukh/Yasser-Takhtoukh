@@ -9,7 +9,7 @@
      &emsp;&emsp;Completed 12 Very Easy And 9 Easy HTB boxes 🟩  <br>
      &emsp;&emsp;Completed 1 Easy And 1 Hard THM boxes 🟥  <br>
 - ### 🏆 Achievements In Sports :  <br>
-     &emsp;&emsp;🥋 2nd Dan Black Belt In Taekwondo  <br>
+     &emsp;&emsp;2nd Dan Black Belt In Taekwondo 🥋  <br>
      &emsp;&emsp;2025 Regional Taekwondo Junior Champion -68kg 🥇  <br>
      &emsp;&emsp;2026 Regional Taekwondo Junior Second Place -73kg 🥈
 - ### 💻 OpenSource Contributions :
